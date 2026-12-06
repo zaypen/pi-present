@@ -1,0 +1,10 @@
+{
+  "name": "pi-present",
+  "version": "0.1.0",
+  "description": "Let the user read files, URLs, and images inline in the terminal without the content entering the model context: markdown image citations render via the terminal graphics protocol, and the present tool pulls and renders referenced content for the user's eyes.",
+  "keywords": ["pi-package", "pi", "pi-coding-agent", "inline-image", "terminal-graphics", "render", "context"],
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "files": ["extensions", "README.md", "LICENSE", "CHANGELOG.md"]
+}
