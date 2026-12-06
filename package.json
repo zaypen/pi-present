@@ -1,10 +1,34 @@
 {
   "name": "pi-present",
-  "version": "0.1.0",
-  "description": "Let the user read files, URLs, and images inline in the terminal without the content entering the model context: markdown image citations render via the terminal graphics protocol, and the present tool pulls and renders referenced content for the user's eyes.",
-  "keywords": ["pi-package", "pi", "pi-coding-agent", "inline-image", "terminal-graphics", "render", "context"],
+  "version": "0.3.0",
+  "description": "Let your agent show you something — without bloating the context. Render files, URLs, and images inline in the terminal: markdown image citations via the graphics protocol, and a present tool that pulls and renders referenced content for the user while the model only sees a short text summary.",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "inline-image",
+    "terminal-graphics",
+    "render",
+    "context"
+  ],
   "license": "MIT",
   "type": "module",
-  "engines": { "node": ">=22" },
-  "files": ["extensions", "README.md", "LICENSE", "CHANGELOG.md"]
+  "engines": {
+    "node": ">=22"
+  },
+  "pi": {
+    "image": "./assets/preview.png"
+  },
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "assets"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
 }
